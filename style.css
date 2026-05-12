@@ -39,7 +39,7 @@ input {
 .button-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    /* This creates the 4-column layout */
+
     gap: 10px;
 }
 
@@ -52,7 +52,7 @@ input {
     color: #ffffff;
     font-size: 20px;
     cursor: pointer;
-    /* Soft neumorphic effect */
+  
     box-shadow: -4px -4px 10px rgba(255, 255, 255, 0.1), 4px 4px 10px rgba(0, 0, 0, 0.5);
 }
 
